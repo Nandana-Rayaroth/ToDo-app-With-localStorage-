@@ -1,0 +1,87 @@
+
+body{
+    /* background-color: cadetblue; */
+    background-color: gray;
+}
+.header-Container{
+    text-align: center;
+    font-size: 2rem;
+    text-shadow: 2px 2px 4px gray;
+}
+.todoSection{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+.input{
+    padding: 12px;
+    width: 220px;
+    border-radius: 8px;
+    box-shadow: 4px 4px 8px black;
+    border: none;
+    /* background-color: rgb(202, 227, 228); */
+    margin: 20px 0px;
+}
+.CompleteContainer{
+    margin: 20px 0px;
+    font-size: 1.4rem;
+}
+.selection{
+    padding: 6px;
+    font-size: 16px;
+    width: 70px;
+}
+.addBtn{
+    padding: 12px;
+    width: 60px;
+    border-radius: 8px;
+    box-shadow: 4px 4px 8px black;
+    background-color: green;
+    border: none;
+}
+.taskContainer{
+    list-style: none;
+    margin-top: 35px;
+}
+.taskContainer li{
+    padding: 10px;
+    display: flex;
+}
+.deleteBtn{
+    padding: 8px;
+    font-size: 14px;
+    background-color: rgb(192, 61, 61);
+    border-radius: 8px;
+    border: none;
+    padding: 14px;
+    margin: 10px;
+}
+.taskDisplay{
+    display: flex;
+    background-color: white;
+    align-items: center;
+    justify-content: center;
+    min-width: 400px;
+    border-radius: 12px;
+    box-shadow: 4px 4px 8px black;
+    margin: 10px;
+    height: 45px;
+}
+.editBtn{
+    padding: 12px;
+    border-radius: 8px;
+    background: rgb(194, 138, 34);
+    font-size: 14px;
+    margin: 10px;
+    min-width: 60px;
+    border: none;
+}
+.saveBtn{
+    padding: 12px;
+    border-radius: 8px;
+    background: green;
+    font-size: 14px;
+    margin: 10px;
+    min-width: 60px;
+    border: none;
+}
